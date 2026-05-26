@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Oae6TDEjp3s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ShaoXi\\source\\repos\\PoemsPlatform\\PoemsPlatform\\PoemsPlatform.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ShaoXi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\ShaoXi\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
